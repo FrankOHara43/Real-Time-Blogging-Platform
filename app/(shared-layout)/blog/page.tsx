@@ -11,7 +11,7 @@ import Link from "next/link";
 import { Suspense } from "react";
 
 export const metadata: Metadata = {
-  title: "Blog | Next.js 16 Tutorial",
+  title: "Blog | Next.js 16",
   description: "Read our latest articles and insights.",
   category: "Web development",
   authors: [{ name: "Jan marshal" }],
